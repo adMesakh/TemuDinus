@@ -1,0 +1,1 @@
+@extends('errors.dasar', ['kode' => '404', 'ikon' => 'kotak-kosong', 'judulGalat' => 'Laporan tidak tersedia', 'isi' => 'Halaman atau laporan yang kamu cari tidak ada, atau sudah dihapus oleh admin.'])

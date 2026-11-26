@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body { @apply bg-canvas font-sans text-ink antialiased; }
+    [x-cloak] { display: none !important; }
+}
+
+@layer components {
+    .wadah { @apply mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-0; }
+    .kartu { @apply rounded-xl border border-line bg-white shadow-raised; }
+
+    .tombol { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60; }
+    .tombol-utama { @apply tombol bg-brand text-white hover:bg-brand-strong; }
+    .tombol-garis { @apply tombol border border-line bg-white text-ink hover:bg-netral-subtle; }
+    .tombol-bahaya { @apply tombol bg-bahaya text-white hover:bg-red-800; }
+    .tombol-teks { @apply inline-flex items-center gap-1 text-sm font-semibold text-brand hover:text-brand-strong; }
+
+    .label { @apply mb-1.5 block text-[13px] font-semibold text-ink-secondary; }
+    .isian { @apply block w-full rounded-lg border-line bg-white px-3 py-2.5 text-sm text-ink placeholder:text-slate-400 focus:border-brand focus:ring-brand; }
+    .isian-galat { @apply border-bahaya bg-bahaya-subtle/30 focus:border-bahaya focus:ring-bahaya; }
+    .galat { @apply mt-1.5 flex items-center gap-1 text-xs font-medium text-bahaya; }
+    .bantuan { @apply mt-1.5 text-xs text-ink-muted; }
+
+    .lencana { @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-semibold; }
+    .chip-filter { @apply inline-flex h-10 items-center gap-2 rounded-lg border border-line bg-white px-3.5 text-sm text-ink-muted shadow-raised; }
+}
