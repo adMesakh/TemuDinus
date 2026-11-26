@@ -77,7 +77,7 @@ Seeder juga mengisi 8 kategori, 10 lokasi kampus, dan 8 contoh laporan beserta f
 Pengujian fungsional berbasis black-box, satu berkas per kelompok use case di `tests/Feature`. Tes memakai SQLite in-memory, jadi tidak perlu MySQL.
 
 ```bash
-php artisan test
+php vendor/bin/phpunit
 ```
 
 ## Struktur kode utama
